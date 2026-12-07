@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T09:52:07.959701+00:00",
+  "checked_at": "2026-12-07T09:50:55.437423+00:00",
   "sources": {
     "玉山銀行": {
       "url": "https://wealth.esunbank.com/zh-tw/-/media/ESUNBANK/Files/Wealth/Bonds/bond_A924.pdf",
@@ -20,7 +20,7 @@
       "change_level": "none",
       "change_reason": null,
       "ok": true,
-      "last_hash": "fdc37e429cd6092ef5e88a4c577ad83a9114228d1b0986e0c077e754698fbd68",
+      "last_hash": "2e69b866f4f204e268b911d9694156631a3c027f75bbd38c61f01a44413bb43a",
       "fee_hash": null,
       "http_status": 200,
       "error": null
@@ -32,7 +32,7 @@
       "change_level": "none",
       "change_reason": null,
       "ok": true,
-      "last_hash": "e2cabd8fcaa3d995d1f6d98541a4bd07176b193bd60bf756b09892ca339c91ce",
+      "last_hash": "2e439280d2c0fd66ffb9bd95ecf7d68e52c06e494d598c2506908c5c18127854",
       "fee_hash": null,
       "http_status": 200,
       "error": null
@@ -44,7 +44,7 @@
       "change_level": "none",
       "change_reason": null,
       "ok": true,
-      "last_hash": "35867ffd744a82b66ccdec0331ede38636e51db595dbf44334b6652088e76444",
+      "last_hash": "7e40d99acc681e594fa2e4878fcc6eec208e8f3ca4d813801b9a76eeb6b5260a",
       "fee_hash": null,
       "http_status": 202,
       "error": null
@@ -56,7 +56,7 @@
       "change_level": "none",
       "change_reason": null,
       "ok": true,
-      "last_hash": "1215fbf6c06c4e90be330fc4bd7d116ec65780d3f1cd94a5585b43021114cec0",
+      "last_hash": "dd522377c39f60f5fb8355e045e0c9185cb1fc20308337a9170fb42319c4fd47",
       "fee_hash": null,
       "http_status": 200,
       "error": null
@@ -68,14 +68,14 @@
       "change_level": "none",
       "change_reason": null,
       "ok": true,
-      "last_hash": "acc36eab0537a5d5daebf6844373b4731fd9e561577171bed488e77ea5e2ddfe",
+      "last_hash": "85c6d461f7a9a7488f3a7ae6937162033c9880324b4e98eed1ae11f89afe5f3f",
       "fee_hash": null,
       "http_status": 200,
       "error": null
     },
     "富邦證券": {
       "url": "https://www.fbs.com.tw/FinancialManagementProducts/OverseasBonds",
-      "changed": true,
+      "changed": false,
       "fee_change_suspected": false,
       "change_level": "none",
       "change_reason": null,
@@ -128,7 +128,7 @@
       "change_level": "none",
       "change_reason": null,
       "ok": true,
-      "last_hash": "838634974cadad2e0bd680be66cdc9464caf80b745565eee855f773f5762878a",
+      "last_hash": "462c035bfafaabbf8344f5c704c57807b9a68bf9512bab68a352e06176374c48",
       "fee_hash": null,
       "http_status": 200,
       "error": null
