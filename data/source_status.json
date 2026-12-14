@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T09:50:55.437423+00:00",
+  "checked_at": "2026-12-14T15:39:22.799237+00:00",
   "sources": {
     "玉山銀行": {
       "url": "https://wealth.esunbank.com/zh-tw/-/media/ESUNBANK/Files/Wealth/Bonds/bond_A924.pdf",
@@ -20,7 +20,7 @@
       "change_level": "none",
       "change_reason": null,
       "ok": true,
-      "last_hash": "2e69b866f4f204e268b911d9694156631a3c027f75bbd38c61f01a44413bb43a",
+      "last_hash": "2a48c6c33952016d000c5da02882ef3f39e2a0e9841bc3970ad2d22f26da6ae2",
       "fee_hash": null,
       "http_status": 200,
       "error": null
@@ -32,7 +32,7 @@
       "change_level": "none",
       "change_reason": null,
       "ok": true,
-      "last_hash": "2e439280d2c0fd66ffb9bd95ecf7d68e52c06e494d598c2506908c5c18127854",
+      "last_hash": "9265c8665e80a3632e71435bc9122f06cd49f45cd190de0ddd08979282b23fae",
       "fee_hash": null,
       "http_status": 200,
       "error": null
@@ -44,14 +44,14 @@
       "change_level": "none",
       "change_reason": null,
       "ok": true,
-      "last_hash": "7e40d99acc681e594fa2e4878fcc6eec208e8f3ca4d813801b9a76eeb6b5260a",
+      "last_hash": "b91dca0a1a8585e8355682b33d01182b64c36d7da3e3e465f83164f3ee1dec20",
       "fee_hash": null,
       "http_status": 202,
       "error": null
     },
     "台新銀行": {
       "url": "https://www.taishinbank.com.tw/TSB/personal/investment/offshore-bond/offshore-bond/TSBankGridPage-000088-00001/",
-      "changed": true,
+      "changed": false,
       "fee_change_suspected": false,
       "change_level": "none",
       "change_reason": null,
@@ -68,7 +68,7 @@
       "change_level": "none",
       "change_reason": null,
       "ok": true,
-      "last_hash": "85c6d461f7a9a7488f3a7ae6937162033c9880324b4e98eed1ae11f89afe5f3f",
+      "last_hash": "1e90be028f1c684a64f557959b759c60d226d7219e71b8c70b50c2bde924f2ee",
       "fee_hash": null,
       "http_status": 200,
       "error": null
@@ -128,7 +128,7 @@
       "change_level": "none",
       "change_reason": null,
       "ok": true,
-      "last_hash": "462c035bfafaabbf8344f5c704c57807b9a68bf9512bab68a352e06176374c48",
+      "last_hash": "8ca4a3f80f652542c06afdb8a25a32829501c46ec0fa804684907f30a3ce3f2c",
       "fee_hash": null,
       "http_status": 200,
       "error": null
